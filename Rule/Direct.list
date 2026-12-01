@@ -21,6 +21,10 @@ DOMAIN-SUFFIX,codecmd.com
 
 # 游戏平台下载与更新 CDN
 DOMAIN-SUFFIX,dl.playstation.net
+DOMAIN-SUFFIX,cdn.playstation.net
+DOMAIN-SUFFIX,update.playstation.net
+DOMAIN-SUFFIX,gs2.sonyentertainmentnetwork.com
+DOMAIN-SUFFIX,dl.sonyentertainmentnetwork.com
 DOMAIN,assets1.xboxlive.com
 DOMAIN,assets2.xboxlive.com
 DOMAIN,dlassets.xboxlive.com

@@ -1,11 +1,5 @@
 # NAME: 本地代理规则
 
-DOMAIN,music.youtube.com
-USER-AGENT,*YouTubeMusic*
-USER-AGENT,*com.google.ios.youtubemusic*
-USER-AGENT,YouTubeMusic*
-USER-AGENT,com.google.ios.youtubemusic*
-
 DOMAIN-SUFFIX,metadata.provider.plex.tv
 DOMAIN-SUFFIX,analytics.plex.tv
 DOMAIN-SUFFIX,metadata-static.plex.tv
@@ -15,7 +9,6 @@ DOMAIN-SUFFIX,mitsea.com
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,sagernet.org
 DOMAIN-SUFFIX,immortalwrt.org
-DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,ipget.net
 DOMAIN-SUFFIX,xslist.org
 DOMAIN-SUFFIX,tome.app
@@ -26,17 +19,28 @@ IP-CIDR,108.160.165.48/32,no-resolve
 DOMAIN-SUFFIX,bumbcdn.com
 DOMAIN,images.plex.tv
 
+# Plex 刮削海报／背景常用图床与元数据（补强，走 Proxy→Surge）
+DOMAIN-SUFFIX,themoviedb.org
+DOMAIN-SUFFIX,tmdb.org
+DOMAIN-SUFFIX,image.tmdb.org
+DOMAIN-SUFFIX,thetvdb.com
+DOMAIN-SUFFIX,artworks.thetvdb.com
+DOMAIN-SUFFIX,fanart.tv
+DOMAIN-SUFFIX,assets.fanart.tv
+DOMAIN-SUFFIX,webservice.fanart.tv
+
 DOMAIN-SUFFIX,plex.tv
 
+DOMAIN-SUFFIX,javgg.net
 DOMAIN-SUFFIX,herokucdn.com
 DOMAIN-SUFFIX,salesforce.com
 
 DOMAIN-SUFFIX,paycalling.com
 DOMAIN-SUFFIX,rustdesk.com
 IP-CIDR,172.67.164.149/32,no-resolve
+IP-CIDR,103.252.114.11/32,no-resolve
 DOMAIN-SUFFIX,airav4.club
 DOMAIN-SUFFIX,netcdn.space
-DOMAIN-SUFFIX,javbee.co
 
 DOMAIN,ngfts.lge.com
 DOMAIN-SUFFIX,meethue.com
@@ -48,7 +52,7 @@ DOMAIN-SUFFIX,lgtvcommon.com
 DOMAIN-SUFFIX,lgwebostv.com
 DOMAIN-SUFFIX,alphonso.tv
 DOMAIN-SUFFIX,lgthinq.com
-
+DOMAIN-SUFFIX,lgthinq.com
 
 DOMAIN-SUFFIX,yohomobile.com
 DOMAIN-SUFFIX,billionconnect.net
@@ -60,26 +64,3 @@ DOMAIN-SUFFIX,stadiamaps.com
 DOMAIN-SUFFIX,drbuho.com
 DOMAIN-SUFFIX,netflixgc.com
 DOMAIN-SUFFIX,podman.io
-DOMAIN-SUFFIX,529062.xyz
-DOMAIN-SUFFIX,verygoodpresets.com
-DOMAIN-SUFFIX,remit.ee
-DOMAIN-SUFFIX,fdcservers.com
-DOMAIN-SUFFIX,geekxw.top
-DOMAIN-SUFFIX,faceulv.com
-DOMAIN-SUFFIX,inets.io
-DOMAIN-SUFFIX,cppzone.com
-DOMAIN-SUFFIX,baigou111.top
-DOMAIN-SUFFIX,ygpy.net
-DOMAIN-SUFFIX,linlujs.men
-DOMAIN-SUFFIX,superbiu.com
-DOMAIN-SUFFIX,bestyun.buzz
-DOMAIN-SUFFIX,mxlk.net
-DOMAIN-SUFFIX,daxgwlwekg.top
-DOMAIN-SUFFIX,gamma.app
-DOMAIN-SUFFIX,hssl8088.icu
-DOMAIN-SUFFIX,tuxera.com
-DOMAIN-SUFFIX,motorauthority.com
-DOMAIN-SUFFIX,project-audio.com
-
-DOMAIN-SUFFIX,1minx.com
-DOMAIN-SUFFIX,lgemembers.com
